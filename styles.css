@@ -1,0 +1,221 @@
+body {
+    margin: 0;               
+    font-family: 'Roboto', sans-serif; 
+    color: #333;             
+    background-color: #eaeaea; 
+    font-size: 16px;         
+/* Основна секція */
+.section-main {
+    background-color: #556b2f;   /* колір фону */
+    padding-top: 40px;           /* внутрішній відступ зверху */
+    padding-bottom: 120px;       /* внутрішній відступ знизу */
+
+    display: flex;               /* flex-контейнер */
+    flex-direction: column;      /* розташування в стовпець */
+    align-items: center;         /* вирівнювання по центру */
+}
+
+.section-main .logo {
+    width: 160px;
+}
+
+.section-main-title {
+    margin-top: 40px;            /* зовнішній відступ зверху */
+    margin-bottom: 20px;         /* зовнішній відступ знизу */
+    color: #fff;                 /* колір тексту */
+    font-family: 'Lora', serif;  /* шрифт Lora */
+    font-size: 55px;             /* розмір тексту */
+    font-weight: 700;            /* напівжирний */
+}
+
+.section-main-subtitle {
+    margin-bottom: 40px;         /* зовнішній відступ знизу */
+    color: #fff;                 /* колір тексту */
+    font-size: 22px;             /* розмір тексту */
+}
+
+.section-main-button {
+    background-color: #8fbc8f;   /* колір фону */
+    border: none;                /* без рамки */
+    border-radius: 25px;         /* округлення */
+    color: #fff;                 /* колір тексту */
+    font-weight: 700;            /* напівжирний */
+    text-transform: uppercase;   /* всі літери великі */
+    padding: 12px 30px;          /* внутрішні відступи */
+    cursor: pointer;             /* курсор-палець при наведенні */
+}
+
+/* ===== Другa секція ===== */
+.second-section {
+    display: flex;                     /* розташування елементів у ряд */
+    justify-content: space-between;    /* пропуски між елементами і межами контейнера */
+    align-items: center;               /* вирівнювання по вертикалі */
+    padding: 100px 0;                  /* внутрішні відступи зверху і знизу */
+}
+
+/* Зображення */
+.second-section img {
+    width: 500px;                      /* ширина */
+    border: 5px solid #556b2f;         /* рамка */
+    border-radius: 20px;               /* заокруглення */
+}
+
+/* Блок із текстовою інформацією */
+.second-section-info {
+    margin-left: 30px;                 /* зовнішній відступ зліва */
+    max-width: 600px;                  /* максимальна ширина */
+}
+
+/* Підзаголовок */
+.section-subtitle {
+    margin-top: 0;                     /* зовнішній відступ зверху */
+    margin-bottom: 10px;               /* зовнішній відступ знизу */
+    color: #8fbc8f;                    /* колір тексту */
+    font-size: 18px;                   /* розмір тексту */
+    font-weight: 700;                  /* напівжирний */
+    text-transform: uppercase;         /* всі літери великі */
+}
+
+/* Заголовок */
+.section-title {
+    margin-top: 0;
+    margin-bottom: 40px;
+    color: #556b2f;
+    font-size: 32px;
+    font-weight: 700;
+    text-transform: capitalize;        /* перші літери кожного слова великі */
+}
+
+/* Основний текст */
+.second-section-text {
+    margin: 30px 0;                    /* зовнішній відступ */
+    color: #666;                       /* колір тексту */
+    font-size: 18px;                   /* розмір тексту */
+}
+
+/* Ім’я */
+.second-section-name {
+    color: #556b2f;                    /* колір тексту */
+    text-transform: capitalize;        /* перші літери кожного слова великі */
+}
+
+/* Підпис / друге ім’я */
+.second-section-name2 {
+    color: #8fbc8f;                    /* колір тексту */
+    font-weight: 700;                  /* напівжирний */
+    text-transform: uppercase;         /* всі літери великі */
+}
+/* ===== Третя секція ===== */
+.third-section {
+    display: flex;                 /* вмикаємо flex */
+    flex-direction: column;        /* елементи в стовпець */
+    align-items: center;           /* вирівнювання по центру */
+    background-color: #f5f5f5;     /* колір фону */
+    padding: 100px 0;              /* внутрішні відступи зверху і знизу */
+}
+
+/* Контейнер для книжок */
+.books-row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap; /* ❗ Забороняє перенос вниз */
+    gap: 20px;
+}
+
+.third-section-books {
+    display: flex;
+    justify-content: center;       /* центрування по горизонталі */
+    align-items: center;           /* центрування по вертикалі */
+    margin-top: 50px;              /* зовнішній відступ зверху */
+    flex-wrap: wrap;               /* перенесення елементів на новий рядок */
+}
+
+/* Окремий блок книги */
+.third-section-book {
+    display: flex;
+    flex-direction: column;        /* елементи в стовпець */
+    align-items: center;           /* вирівнювання по центру */
+    margin: 10px 20px;             /* зовнішні відступи */
+}
+
+/* Зображення книги */
+.book-img {
+    height: 200px;                 /* висота зображення */
+}
+
+/* Назва книги */
+.book-title {
+    margin-top: 10px;              /* зовнішній відступ зверху */
+    margin-bottom: 5px;            /* зовнішній відступ знизу */
+    color: #556b2f;                /* колір тексту */
+    font-size: 22px;               /* розмір тексту */
+    font-weight: 700;              /* напівжирний */
+}
+
+/* Автор */
+.book-author {
+    margin: 2px 0;                 /* зовнішні відступи*
+/* ===== FOOTER ===== */
+.footer {
+    display: flex;
+    flex-direction: column;    /* елементи в стовпець */
+    align-items: center;       /* вирівнювання по центру */
+    background-color: #2f4f4f; /* колір фону */
+    padding: 100px 0;          /* внутрішні відступи */
+}
+
+/* Заголовок у футері */
+.footer-title {
+    color: #fff;               /* колір тексту */
+}
+
+/* Текст у футері */
+.footer-text {
+    width: 600px;              /* ширина */
+    text-align: center;        /* вирівнювання тексту */
+    margin-top: 0;             /* зовнішній відступ зверху */
+    margin-bottom: 20px;       /* зовнішній відступ знизу */
+    color: #8fbc8f;            /* колір тексту */
+    font-size: 20px;           /* розмір тексту */
+}
+
+/* Основний текст у футері */
+.footer-text-main {
+    color: #fff;
+}
+
+/* Форма */
+.footer-form {
+    display: flex;
+    flex-direction: column;    /* елементи в стовпець */
+    align-items: center;       /* вирівнювання по центру */
+}
+
+/* Заголовок форми */
+.form-title {
+    margin-top: 20px;          /* зовнішній відступ зверху */
+    margin-bottom: 10px;       /* зовнішній відступ знизу */
+    text-align: center;        /* вирівнювання тексту */
+    color: #fff;               /* колір тексту */
+    font-weight: 700;          /* напівжирний */
+    text-transform: uppercase; /* всі літери великі */
+}
+
+/* Поля вводу */
+.form-input {
+    width: 400px;              /* ширина */
+
+#terms {
+    /* ??? ????? ???????????, ?? ????????? ?? ???????????? ?? 100% */
+    width: auto; 
+    
+    /* ???? ?? ?????? ??????? ?????? ???????? (?????? ?? ? ???? ????????? ????????) */
+    /* ?????????????? transform: scale() ??? ?????? ?????????? */
+    transform: scale(1.2); 
+    
+    /* ??????? ??????? ??? ????????? ? ??????? */
+    margin-right: 8px; 
+    
+    /* ???????????? ?? ????????? */
+    vertical-align: middle; 
+}
